@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="root" id="root">
+
+    </div>
+
+    <script src="index.js" type="module"> </script>
+    
+</body>
+</html>
+
+<!-- 
+NOTES:
+        first load react then use ORDER MATTERS.....
+        It override everything after rendering (Only in the region where it is being use, won't disturb where it is not used).... 
+        This is why react is a library not framework
+        React.createElement('h1',
+                            {'id':'heading',
+                                'props' : 'value'  (could be like style : {props : value}  inline styling )
+                            },
+                             "Welcome to the world of React");
+-->
